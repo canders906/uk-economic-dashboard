@@ -1,0 +1,24 @@
+name: Refresh UK indicators
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 10 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: refresh-uk-indicators
+  cancel-in-progress: false
+jobs:
+  verify-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify all four indicators
+        run: python3 refresh.py
+      - name: Publish verified snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshot.json verification.log
+          git commit -m "Refresh verified UK indicators"
+          git push
