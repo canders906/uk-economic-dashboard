@@ -1,0 +1,31 @@
+UK economic dashboard | Successful refresh
+Completed at 2026-11-30T17:26:42Z (UTC)
+Checks compare each ONS JSON feed with the latest row at matching frequency in its separately retrieved public HTML table.
+All dates below are observation periods. A refresh can succeed with unchanged observations.
+
+PASS  Real GDP growth (IHYQ) | 47 plotted observations
+Dashboard: Q3 2026 | 0.7 % | period end 2026-09-30
+Official table: 2026 Q3 | 0.7 %
+Table: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihyq/pn2
+Feed: https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihyq/pn2/data
+
+PASS  Consumer price inflation (D7G7) | 142 plotted observations
+Dashboard: Oct 2026 | 3.6 % | period end 2026-10-31
+Official table: 2026 OCT | 3.6 %
+Table: https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23
+Feed: https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23/data
+
+PASS  Unemployment rate (MGSX) | 141 plotted observations
+Dashboard: Jul–Sep 2026 | 4.6 % | period end 2026-09-30
+Official table: 2026 AUG | 4.6 %
+Table: https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms
+Feed: https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms/data
+
+PASS  Sterling exchange rate (AUSS) | 141 plotted observations
+Dashboard: Sep 2026 | 1.3415 USD/GBP | period end 2026-09-30
+Official table: 2026 SEP | 1.3415 USD/GBP
+Table: https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/auss/mret
+Feed: https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/auss/mret/data
+
+MGSX uses the centre month as the ONS table key. The chart displays the full three-month interval.
+Result: 4 of 4 official table comparisons passed.
