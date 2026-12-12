@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-11T03:47:58Z",
+  "refreshed_at": "2026-12-12T03:40:53Z",
   "start_year": 2015,
   "series": [
     {
@@ -2419,14 +2419,19 @@
           "date": "2026-09-30",
           "period": "Sep 2026",
           "value": 1.3415
+        },
+        {
+          "date": "2026-10-31",
+          "period": "Oct 2026",
+          "value": 1.3292
         }
       ],
       "check": {
-        "period": "Sep 2026",
-        "value": 1.3415,
+        "period": "Oct 2026",
+        "value": 1.3292,
         "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/auss/mret",
-        "source_key": "2026 SEP",
-        "source_text": "1.3415"
+        "source_key": "2026 OCT",
+        "source_text": "1.3292"
       }
     }
   ]
