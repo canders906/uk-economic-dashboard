@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-14T02:09:23Z",
+  "refreshed_at": "2026-12-15T07:55:46Z",
   "start_year": 2015,
   "series": [
     {
@@ -1696,14 +1696,19 @@
           "date": "2026-09-30",
           "period": "Jul–Sep 2026",
           "value": 4.6
+        },
+        {
+          "date": "2026-10-31",
+          "period": "Aug–Oct 2026",
+          "value": 4.7
         }
       ],
       "check": {
-        "period": "Jul–Sep 2026",
-        "value": 4.6,
+        "period": "Aug–Oct 2026",
+        "value": 4.7,
         "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
-        "source_key": "2026 AUG",
-        "source_text": "4.6"
+        "source_key": "2026 SEP",
+        "source_text": "4.7"
       }
     },
     {
