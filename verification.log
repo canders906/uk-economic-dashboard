@@ -1,5 +1,5 @@
 UK economic dashboard | Successful refresh
-Completed at 2026-12-15T07:55:46Z (UTC)
+Completed at 2026-12-16T04:51:07Z (UTC)
 Checks compare each ONS JSON feed with the latest row at matching frequency in its separately retrieved public HTML table.
 All dates below are observation periods. A refresh can succeed with unchanged observations.
 
