@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-16T04:51:07Z",
+  "refreshed_at": "2026-12-16T20:00:55Z",
   "start_year": 2015,
   "series": [
     {
@@ -973,13 +973,18 @@
           "date": "2026-10-31",
           "period": "Oct 2026",
           "value": 3.6
+        },
+        {
+          "date": "2026-11-30",
+          "period": "Nov 2026",
+          "value": 3.6
         }
       ],
       "check": {
-        "period": "Oct 2026",
+        "period": "Nov 2026",
         "value": 3.6,
         "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
-        "source_key": "2026 OCT",
+        "source_key": "2026 NOV",
         "source_text": "3.6"
       }
     },
